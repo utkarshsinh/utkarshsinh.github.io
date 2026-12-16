@@ -1,606 +1,280 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Utkarsh Sinh</title>
-        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="assets/logo.png" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top" id="mainNav">
-            <div class="container">
-                <a class="navbar-brand" href="#page-top">Utkarsh Sinh</a>
-                <!-- <iframe src="https://embed.lottiefiles.com/animation/114792"></iframe> -->
-                <!-- <iframe src="https://embed.lottiefiles.com/animation/102117"></iframe> -->
-                <!-- <iframe src="https://embed.lottiefiles.com/animation/91373"></iframe> -->
-                <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
-<lottie-player src="https://assets3.lottiefiles.com/packages/lf20_y0audy3z.json"  background="transparent"  speed="1"  style="width: 55px; height: 55px;"  loop  autoplay></lottie-player>
-                <button class="navbar-toggler text-uppercase font-weight-bold bg-primary text-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                    Menu
-                    <i class="fas fa-bars"></i>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="#portfolio">Portfolio</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="#about">About</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="#skills">Skills</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="#contact">Contact</a></li>
-                    </ul>
-                </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utkarsh Sinh — Senior Software Engineer at Capital One</title>
+  <meta name="description" content="Utkarsh Sinh builds distributed systems at Capital One. Explore his work in banking, energy, and cloud engineering, his projects, and his résumé.">
+  <meta name="author" content="Utkarsh Sinh">
+  <meta name="theme-color" content="#faf7ef">
+  <link rel="canonical" href="https://utkarshsinh.netlify.app/">
+  <meta property="og:title" content="Utkarsh Sinh — Senior Software Engineer">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Engineering at Capital One, cloud systems on AWS, and side projects like SpinTyre.">
+  <meta property="og:url" content="https://utkarshsinh.netlify.app/">
+  <meta property="og:image" content="https://utkarshsinh.netlify.app/assets/img/portfolio.jpg">
+  <meta property="og:image:alt" content="Utkarsh Sinh, Senior Software Engineer at Capital One. A hiker overlooks an alpine valley at sunrise.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      if (localStorage.getItem("theme") === "night") document.documentElement.dataset.theme = "night";
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/scripts.js" defer></script>
+  <script src="js/clusters.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Utkarsh Sinh",
+    "url": "https://utkarshsinh.netlify.app/",
+    "jobTitle": "Senior Software Engineer",
+    "worksFor": {"@type": "Organization", "name": "Capital One"},
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "University of California, Riverside"},
+      {"@type": "CollegeOrUniversity", "name": "Indian Institute of Technology (ISM) Dhanbad"}
+    ],
+    "sameAs": ["https://github.com/utkarshsinh", "https://www.linkedin.com/in/-utkarsh-sinh/"]
+  }
+  </script>
+</head>
+<body id="top">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="masthead">
+    <div class="container head-inner">
+      <a class="brand" href="#top" aria-label="Utkarsh Sinh home"><svg class="icon mark" aria-hidden="true"><use href="assets/icons.svg#mark"/></svg>Utkarsh Sinh</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#recognition">Recognition</a>
+      </nav>
+      <div class="head-actions">
+        <button type="button" class="theme icon-button" aria-label="Switch to night theme" hidden><svg class="icon moon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg></button>
+        <a class="button contact-link" href="#contact"><span class="long">Get in touch</span><span class="short">Contact</span> <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+        <button type="button" class="menu-button icon-button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation" hidden><svg class="icon menu" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg><svg class="icon close" aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="about" class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="intro">
+          <p class="eyebrow">Hello, I’m</p>
+          <h1 id="hero-title">Utkarsh Sinh<span>.</span></h1>
+          <p class="role">Senior Software Engineer at <strong>Capital One</strong></p>
+          <p class="bio">I build distributed systems with Java, Kafka, and AWS. I also created SpinTyre, an app where car enthusiasts share videos of their builds.</p>
+          <div class="intro-links">
+            <a class="button" href="#projects">View projects <svg class="icon down" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
+            <a class="button secondary" href="assets/Utkarsh-Sinh-Resume.pdf" download>Résumé <svg class="icon download" aria-hidden="true"><use href="assets/icons.svg#download"/></svg></a>
+            <div class="social">
+              <a href="https://github.com/utkarshsinh" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg class="icon github" aria-hidden="true"><use href="assets/icons.svg#github"/></svg></a>
+              <a href="https://www.linkedin.com/in/-utkarsh-sinh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="icon linkedin" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg></a>
             </div>
-        </nav>
-        <!-- Masthead-->
-        <header class="masthead bg-primary text-white text-center gradient">
-            <div class="container d-flex align-items-center flex-column">
-                <!-- Masthead Avatar Image-->
-                <!-- <img class="masthead-avatar mb-5" src="assets/img/avataaars.svg" alt="..." /> -->
-                <!-- <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script> -->
-<lottie-player src="https://assets6.lottiefiles.com/packages/lf20_efbizstn.json"  background="transparent"  speed="1"  style="width: 400px; height: 400px; margin-top: -100px;"  loop  autoplay></lottie-player>
-                <!-- <img class="masthead-avatar mb-5" src="assets/img/81248-watch-computer-animation.gif" alt="..." /> -->
-                <!-- <iframe src="https://embed.lottiefiles.com/animation/81248"></iframe> -->
-                <!-- Masthead Heading-->
-                <h1 class="masthead-heading text-uppercase mb-0">Hello, I'm Utkarsh</h1>
-                <!-- Icon Divider-->
-                <!-- <iframe src="https://embed.lottiefiles.com/animation/91367"></iframe> -->
-                <div class="divider-custom divider-light">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon"><i class="fa-solid fa-code"></i></div>
-                    <div class="divider-custom-line"></div>
-                </div>
-                <!-- <iframe src="https://embed.lottiefiles.com/animation/114792"></iframe> -->
-                <!-- Masthead Subheading-->
-                <p class="masthead-subheading font-weight-light mb-0">Master's Student in Computer Science @ University of California, Riverside</p>
-            </div>
-        </header>
-        <!-- Portfolio Section-->
-        <section class="page-section portfolio" data-aos="fade-in" data-aos-duration="2000" id="portfolio">
-            <div class="container">
-                <!-- Portfolio Section Heading-->
-                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Portfolio</h2>
-                <!-- Icon Divider-->
-                <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon"><i class="fa-solid fa-file-pen"></i></div>
-                    <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Grid Items-->
-                <div class="row justify-content-center" >
-                    <!-- Portfolio Item 1-->
-                    <div class="col-md-6 col-lg-4 mb-5" data-aos="flip-left" data-aos-duration="2000" >
-                        <div class="portfolio-item mx-auto"data-bs-toggle="modal" data-bs-target="#portfolioModal1">
-                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><h2>Food Delivery Website</h2></div>
-                            </div>
-                            <img class="img-fluid" src="assets/img/portfolio/omnifood.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 2-->
-                    <div class="col-md-6 col-lg-4 mb-5" data-aos="flip-left" data-aos-duration="2000" >
-                        <div class="portfolio-item mx-auto"data-bs-toggle="modal" data-bs-target="#portfolioModal2">
-                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><h2>Weather Project</h2></div>
-                            </div>
-                            <img class="img-fluid" src="assets/img/portfolio/weather.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 3-->
-                    <div class="col-md-6 col-lg-4 mb-5" data-aos="flip-left" data-aos-duration="2000">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal3">
-                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><h2>To-do List</h2></div>
-                            </div>
-                            <img class="img-fluid" src="assets/img/portfolio/todo.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 4-->
-                    <div class="col-md-6 col-lg-4 mb-5 mb-lg-0" data-aos="flip-left" data-aos-duration="2000">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal4">
-                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><h2>Secrets App</h2></div>
-                            </div>
-                            <img class="img-fluid" src="assets/img/portfolio/secrets-new-1.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 5-->
-                    <div class="col-md-6 col-lg-4 mb-5 mb-md-0" data-aos="flip-left" data-aos-duration="2000" >
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal5">
-                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><h2>Note Keeper</h2></div>
-                            </div>
-                            <img class="img-fluid" src="assets/img/portfolio/keeper-new.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 6-->
-                    <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-duration="2000">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal6">
-                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><h2>Simple Calculator</h2></div>
-                            </div>
-                            <img class="img-fluid" src="assets/img/portfolio/calculator.png" alt="..." />
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!-- <iframe src="https://embed.lottiefiles.com/animation/114792"></iframe> -->
-        </section>
-        <!-- About Section-->
-        <!-- Can add gradient class but can't be seen in netlify -->
-        <section class="page-section bg-primary text-white mb-0 gradient" data-aos="fade-in" data-aos-duration="2000" id="about">
-            <div class="container">
-                <!-- About Section Heading-->
-                <h2 class="page-section-heading text-center text-uppercase text-white">About</h2>
-                <!-- Icon Divider-->
-                <div class="divider-custom divider-light">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon"><i class="fa-solid fa-address-card"></i></div>
-                    <div class="divider-custom-line"></div>
-                </div>
-                <!-- About Section Content-->
-                <div class="row">
-                    <div class="col-lg-4 ms-auto"><p class="lead">Welcome to my corner of Internet. I am a computer science graduate student at UCR and have over 3 years of experience as a software engineer. While I’m a Full-Stack developer, my expertise is in Data Structures, Algorithms and C++</p></div>
-                    <div class="col-lg-4 me-auto"><p class="lead">With interest in problem solving and programming I do also have a professional experience in automation testing. I also have familiarity working with Javascript, Node.JS, Python, Selenium and React. <br>Take a look at my work and get in touch!</p></div>
-                </div>
-                <!-- About Section Button-->
-                <div class="text-center mt-4">
-                    <a class="btn btn-xl btn-outline-light" href="https://drive.google.com/file/d/1D6K6HULMz1PJxfQbzRh3qO6DO5tVjEIp/view?usp=sharing" target="_blank">
-                        <i class="fas fa-download me-2"></i>
-                        Resume
-                    </a>
-                </div>
-            </div>
-        </section>
-        	<!-- SKILLS -->
-
-	<section class="page-section portfolio" data-aos="fade-in" data-aos-duration="2000" id="skills">
-		<div class="container">
-            
-			<!-- SKILLS Section Heading -->
-			<h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Skills</h2>
-
-			<!-- Icon Divider -->
-			<div class="divider-custom">
-				<div class="divider-custom-line"></div>
-				<div class="divider-custom-icon">
-					<i class="fa-solid fa-laptop"></i>
-				</div>
-				<div class="divider-custom-line"></div>
-			</div>
-
-			<!-- SKILLS Grid Items -->
-			<div class="row">
-                
-				<!-- Skill 11 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2 " data-aos="zoom-in" data-aos-duration="2000" >
-					<div class="portfolio-item text-center"  >
-						<img class="img-fluid inner-img" src="assets/img/skills/html-css-new.png">
-						<h5 class="text-secondary mb-0 " > HTML/CSS </h6>
-                        <br>
-                        <br>
-					</div>
-				</div>
-
-
-				<!-- Skill 12 -->
-			
-				<!-- Skill 13 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center" >
-						<img class="img-fluid inner-img" src="assets/img/skills/js.png" alt="">
-						<h5 class="text-secondary mb-0" >JavaScript</h6>
-					</div>
-				</div>
-
-				<!-- Skill 14 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2"data-aos="zoom-in" data-aos-duration="2000" >
-					<div class="portfolio-item text-center" >
-						<img class="img-fluid inner-img" src="assets/img/skills/bootsrap.png" alt="">
-						<h5 class="text-secondary mb-0" >Bootstrap</h6>
-                       
-					</div>
-				</div>
-
-				<!-- Skill 15 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000" >
-					<div class="portfolio-item text-center">
-						<img class="img-fluid inner-img" src="assets/img/skills/react-new.png" alt="">
-						<h5 class="text-secondary mb-0">React</h6>
-					</div>
-				</div>
-
-				<!-- Skill 16 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center" >
-						<img class="img-fluid inner-img" src="assets/img/skills/nodejs.png" alt="">
-						<h5 class="text-secondary mb-0" >Nodejs</h6>
-					</div>
-				</div>
-				<!-- Skill 21 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center">
-						<img class="img-fluid inner-img" src="assets/img/skills/github.png" alt="">
-						<h5 class="text-secondary mb-0" > GitHub </h6>
-					</div>
-				</div>
-
-
-				<!-- Skill 22 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center" >
-						<img class="img-fluid inner-img" src="assets/img/skills/mongo-white-new.png" alt="">
-						<h5 class="text-secondary mb-0"> MongoDB </h6>
-					</div>
-				</div>
-
-				<!-- Skill 23 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center" >
-						<img class="img-fluid inner-img" src="assets/img/skills/cpp-new.png" alt="">
-						<h5 class="text-secondary mb-0"> C++ </h6>
-					</div>
-				</div>
-
-				<!-- Skill 24 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center" >
-						<img class="img-fluid inner-img" src="assets/img/skills/python.webp" alt="">
-						<h5 class="text-secondary mb-0"> Python </h6>
-					</div>
-				</div>
-
-				<!-- Skill 25 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center" >
-						<img class="img-fluid inner-img" src="assets/img/skills/opencv-new.png" alt="">
-						<h5 class="text-secondary mb-0"> OpenCV </h6>
-					</div>
-				</div>
-
-				<!-- Skill 26 -->
-				<div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center" >
-						<img class="img-fluid inner-img" src="assets/img/skills/django-big.png" alt="">
-						<h5 class="text-secondary mb-0"> Django </h6>
-					</div>
-				</div>
-
-                <div class="col-xs-12 col-sm-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-duration="2000">
-					<div class="portfolio-item text-center">
-						<img class="img-fluid inner-img" src="assets/img/skills/selenium-new.png" alt="">
-						<h5 class="text-secondary mb-0" > Selenium </h6>
-					</div>
-				</div>
-               
-			</div>
-			<!-- /.row -->
-
-		</div>
-	</section>
-
-        <div data-aos="fade-in" data-aos-duration="2000" style="width: 100%"><iframe width="100%" height="600" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=University%20of%20California,%20Riverside+(My%20Business%20Name)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"><a href="https://www.maps.ie/distance-area-calculator.html">measure distance on map</a></iframe></div>
-        <!-- Contact Section-->
-        <section class="page-section" data-aos="fade-in" data-aos-duration="2000" id="contact">
-            <div class="container">
-                <!-- <iframe style="flex:right;" src="https://embed.lottiefiles.com/animation/114792"></iframe> -->
-                <!-- Contact Section Heading-->
-                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Contact Me</h2>
-                <!-- Icon Divider-->
-                <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon"><i class="fa-solid fa-message"></i></div>
-                    <div class="divider-custom-line"></div>
-                </div>
-                <!-- Contact Section Form-->
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 col-xl-7">
-                        <!-- * * * * * * * * * * * * * * *-->
-                        <!-- * * SB Forms Contact Form * *-->
-                        <!-- * * * * * * * * * * * * * * *-->
-                        <!-- This form is pre-integrated with SB Forms.-->
-                        <!-- To make this form functional, sign up at-->
-                        <!-- https://startbootstrap.com/solution/contact-forms-->
-                        <!-- to get an API token!-->
-                        <form id="contactForm" name="portfolio" method="POST" data-netlify="true">
-                            <!-- Name input-->
-                            <div class="form-floating mb-3">
-                                <input class="form-control" id="name" type="text" placeholder="Enter your name..." name="name" />
-                                <label for="name">Full name</label>
-                            </div>
-                            <!-- Email address input-->
-                            <div class="form-floating mb-3">
-                                <input class="form-control" id="email" type="email" placeholder="name@example.com" name="email" />
-                                <label for="email">Email address</label>
-                            </div>
-                            <!-- Phone number input-->
-                            <div class="form-floating mb-3">
-                                <input class="form-control" id="phone" type="tel" placeholder="(123) 456-7890" name="phone" />
-                                <label for="phone">Phone number</label>
-                            </div>
-                            <!-- Message input-->
-                            <div class="form-floating mb-3">
-                                <textarea class="form-control" id="message" type="text" placeholder="Enter your message here..." style="height: 10rem" name="message"></textarea>
-                                <label for="message">Message</label>
-                            </div>
-                            <button class="btn btn-primary btn-xl " id="submitButton" type="submit">Send</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-            
-        </section>
-        <!-- Footer-->
-        
-        <footer class="footer text-center">
-            <div class="container">
-                <div class="row">
-                    <!-- Footer Location-->
-                    <div class="col-lg-4 mb-5 mb-lg-0">
-                        <h4 class="text-uppercase mb-4">Get in touch</h4>
-                        <p class="lead mb-0">
-                            <a href="mailto: utkarshsinh96@gmail.com" >utkarshsinh96@gmail.com</a>
-                            <br />
-                            <a href="tel:+919587125159">+1(571)539-9723</a>
-                        </p>
-                    </div>
-                    <!-- Footer Social Icons-->
-                    <div class="col-lg-4 mb-5 mb-lg-0">
-                        <h4 class="text-uppercase mb-4">Around the Web</h4>
-                       
-                        <!-- <span class="iconify" data-icon="simple-icons:leetcode"></span> -->
-                        <a class="btn btn-outline-light btn-social mx-1" href="https://leetcode.com/utkarshsinh96/" target="_blank"><span class="iconify" data-icon="simple-icons:leetcode"></span></a>
-                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.linkedin.com/in/-utkarsh-sinh/" target="_blank"><i class="fab fa-fw fa-linkedin-in"></i></a>
-                        <a class="btn btn-outline-light btn-social mx-1" href="https://auth.geeksforgeeks.org/user/utkarshsinh/profile" target="_blank"><span class="iconify" data-icon="simple-icons:geeksforgeeks"></span></a>
-                        <a class="btn btn-outline-light btn-social mx-1" href="https://github.com/utkarshsinh" target="_blank"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                    <!-- Footer About Text-->
-                    <div class="col-lg-4">
-                        <h4 class="text-uppercase mb-4">Interests</h4>
-                        <p class="lead mb-0">
-                            In my free time, I enjoy most of my time being playing outdoors :)
-                            <!-- <a href="http://startbootstrap.com">Start Bootstrap</a> -->
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </footer>
-        <!-- Copyright Section-->
-        <div class="copyright py-4 text-center text-white">
-            <div class="container"><small>Copyright &copy; Your Website 2022</small></div>
+          </div>
         </div>
-        <!-- Portfolio Modals-->
-        <!-- Portfolio Modal 1-->
-        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" aria-labelledby="portfolioModal1" aria-hidden="true">
-            <div class="modal-dialog modal-xl">
-                <div class="modal-content">
-                    <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button></div>
-                    <div class="modal-body text-center pb-5">
-                        <div class="container">
-                            <div class="row justify-content-center">
-                                <div class="col-lg-8">
-                                    <!-- Portfolio Modal - Title-->
-                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Food Delivery Website</h2>
-                                    <!-- Icon Divider-->
-                                    <div class="divider-custom">
-                                        <div class="divider-custom-line"></div>
-                                        <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                        <div class="divider-custom-line"></div>
-                                    </div>
-                                    <!-- Portfolio Modal - Image-->
-                                    <img class="img-fluid rounded mb-5" src="assets/img/portfolio/omnifood.png" alt="..." />
-                                    <!-- Portfolio Modal - Text-->
-                                    <p class="mb-4">Fully responsive landing page of a food delivery website made using HTML CSS and Javascript.It describes the structure of the webpage. First of all it has an header tag to display the name of the project. The navigation bar contains tabs of 'Food delivery, 'How it works', 'Our Cities' 'Sign-up' and the logo of the company  followed by the background image with some more details of the “Omni Food” along with the featured products.<br><a href="https://omni-food-utkarshsinh.netlify.app/" target="_blank">https://omni-food-utkarshsinh.netlify.app/</a></p>
-                                    <a href="https://github.com/utkarshsinh/FoodProject" target="_blank">
-                                    <button class="btn btn-primary" >
-                                        <i class="fa-solid fa-code"></i>
-                                        Code Link
-                                    </button>
-                                    </a>
-                                
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      </div>
+    </section>
+
+    <aside class="highlights" aria-label="At a glance">
+      <ul class="container">
+        <li><svg class="icon case" aria-hidden="true"><use href="assets/icons.svg#case"/></svg><div><strong>6 years</strong><span>Engineering experience</span></div></li>
+        <li><svg class="icon layers" aria-hidden="true"><use href="assets/icons.svg#layers"/></svg><div><strong>300K+</strong><span>Documents processed daily</span></div></li>
+        <li><svg class="icon award" aria-hidden="true"><use href="assets/icons.svg#award"/></svg><div><strong>AWS Certified</strong><span>Solutions Architect – Associate</span></div></li>
+        <li><svg class="icon cap" aria-hidden="true"><use href="assets/icons.svg#cap"/></svg><div><strong>M.S. in CS</strong><span>UC Riverside</span></div></li>
+      </ul>
+    </aside>
+
+    <section class="block container split" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title">Experience</h2>
+        <a class="text-link" href="assets/Utkarsh-Sinh-Resume.pdf" target="_blank" rel="noopener noreferrer">Open résumé <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+      </div>
+      <div class="jobs">
+        <details open>
+          <summary>
+            <span class="company"><img src="assets/img/capital-one.png" alt="" width="50" height="50" loading="lazy"></span>
+            <span class="job-title"><strong>Capital One</strong>Senior Software Engineer</span>
+            <span class="period">Sep 2024 – Present</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="job-info">
+            <p>I led the development of Spring Boot services that process over 300,000 documents a day. I designed the Kafka consumers to distribute that work and made retries safe so a failed event wouldn’t create duplicate records.</p>
+            <p>I built pipelines that load data into Snowflake and helped bring unit test coverage above 90%. I also mentor engineers through design reviews.</p>
+            <ul class="tools" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>AWS</li><li>Snowflake</li></ul>
+          </div>
+        </details>
+        <details>
+          <summary>
+            <span class="company"><img src="assets/img/dvi.png" alt="" width="50" height="50" loading="lazy"></span>
+            <span class="job-title"><strong>DVI Grid Solutions</strong>Senior Software Engineer</span>
+            <span class="period">2026</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="job-info">
+            <p>At DVI, a Dominion Energy company, I built services for electric utilities that share a grid planning platform. Each request carried the utility’s identity so the services could keep customer data separate.</p>
+            <p>I automated grid data imports with Kafka and split meter reading logic into smaller components that engineers could test independently.</p>
+            <ul class="tools" aria-label="Technologies"><li>Java 17</li><li>Kafka</li><li>REST APIs</li><li>Kubernetes</li></ul>
+          </div>
+        </details>
+        <details>
+          <summary>
+            <span class="company"><img src="assets/img/cgi.png" alt="" width="50" height="50" loading="lazy"></span>
+            <span class="job-title"><strong>CGI</strong>Software Engineer</span>
+            <span class="period">Jul 2019 – Aug 2022</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="job-info">
+            <p>I built access controls for enterprise applications and set API versioning standards so teams could release changes without breaking existing integrations.</p>
+            <p>I improved database performance by 40% by tuning SQL queries, indexes, and table structures. CGI recognized my work with Apex Awards for client delivery and collaboration.</p>
+            <ul class="tools" aria-label="Technologies"><li>Spring Boot</li><li>OAuth 2.0</li><li>JWT</li><li>SQL</li></ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="block projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="projects-title">Selected projects</h2>
+          <a href="https://github.com/utkarshsinh?tab=repositories" class="text-link" target="_blank" rel="noopener noreferrer">All repositories <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
         </div>
-        <!-- Portfolio Modal 2-->
-        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" aria-labelledby="portfolioModal2" aria-hidden="true">
-            <div class="modal-dialog modal-xl">
-                <div class="modal-content">
-                    <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button></div>
-                    <div class="modal-body text-center pb-5">
-                        <div class="container">
-                            <div class="row justify-content-center">
-                                <div class="col-lg-8">
-                                    <!-- Portfolio Modal - Title-->
-                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Weather App</h2>
-                                    <!-- Icon Divider-->
-                                    <div class="divider-custom">
-                                        <div class="divider-custom-line"></div>
-                                        <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                        <div class="divider-custom-line"></div>
-                                    </div>
-                                    <!-- Portfolio Modal - Image-->
-                                    <img class="img-fluid rounded mb-5" src="assets/img/portfolio/weather.png" alt="..." />
-                                    <!-- Portfolio Modal - Text-->
-                                    <p class="mb-4">Here I built a simple, yet fully functional weather app with JavaScript which will show the weather information that it will get using a public API from operweather.org .It displays a live weather forecast values, an Icon to refresh the weather status, with its corresponding image the temperature value (32°C) in Celsius unit, the weather description (haze), and then the user's city.<br><a href="https://weather-app-utkarshsinh.netlify.app/" target="_blank">https://weather-app-utkarshsinh.netlify.app/</a></p>
-                                    <a href="https://github.com/utkarshsinh/WeatherProject" target="_blank">
-                                        <button class="btn btn-primary" >
-                                            <i class="fa-solid fa-code"></i>
-                                            Code Link
-                                        </button>
-                                        </a>
-                                        
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <div class="project-grid">
+          <article>
+            <div class="art phones" aria-hidden="true">
+              <img alt="" src="assets/img/garage.jpg" loading="lazy" width="591" height="1280">
+              <img alt="" src="assets/img/spintyre.jpg" loading="lazy" width="591" height="1280">
             </div>
-        </div>
-        <!-- Portfolio Modal 3-->
-        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" aria-labelledby="portfolioModal3" aria-hidden="true">
-            <div class="modal-dialog modal-xl">
-                <div class="modal-content">
-                    <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button></div>
-                    <div class="modal-body text-center pb-5">
-                        <div class="container">
-                            <div class="row justify-content-center">
-                                <div class="col-lg-8">
-                                    <!-- Portfolio Modal - Title-->
-                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">To-do List</h2>
-                                    <!-- Icon Divider-->
-                                    <div class="divider-custom">
-                                        <div class="divider-custom-line"></div>
-                                        <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                        <div class="divider-custom-line"></div>
-                                    </div>
-                                    <!-- Portfolio Modal - Image-->
-                                    <img class="img-fluid rounded mb-5" src="assets/img/portfolio/todo.png" alt="..." />
-                                    <!-- Portfolio Modal - Text-->
-                                    <p class="mb-4">This is a Todolist web application that uses ejs templating for front-end and uses Node.js and Express for backend. The todo items are stored on a MongoDB. Initially when you open the application you don’t see any items but you can add items by yourselves and when you add an item a post route is triggered which creates a database item and stores it inside the relevant database which is currently connected to localhost:27017 but it can be connected anywhere as wished. The css used to style is stored inside the public directory to serve up static assets.</p>
-                                    <a href="https://github.com/utkarshsinh/To-do" target="_blank">
-                                        <button class="btn btn-primary" >
-                                            <i class="fa-solid fa-code"></i>
-                                            Code Link
-                                        </button>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="project-copy">
+              <h3>SpinTyre</h3>
+              <p>I made an app for car enthusiasts to share short videos, follow creators, and save their favorite clips. It’s available on iPhone and iPad with an Apple Watch companion.</p>
+              <div class="project-links">
+                <a href="https://apps.apple.com/us/app/spintyre/id6748114910" class="text-link" target="_blank" rel="noopener noreferrer">App Store <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+                <a href="https://spintyre.netlify.app/" class="text-link" target="_blank" rel="noopener noreferrer">Website <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+              </div>
             </div>
-        </div>
-        <!-- Portfolio Modal 4-->
-        <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" aria-labelledby="portfolioModal4" aria-hidden="true">
-            <div class="modal-dialog modal-xl">
-                <div class="modal-content">
-                    <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button></div>
-                    <div class="modal-body text-center pb-5">
-                        <div class="container">
-                            <div class="row justify-content-center">
-                                <div class="col-lg-8">
-                                    <!-- Portfolio Modal - Title-->
-                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Secrets App</h2>
-                                    <!-- Icon Divider-->
-                                    <div class="divider-custom">
-                                        <div class="divider-custom-line"></div>
-                                        <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                        <div class="divider-custom-line"></div>
-                                    </div>
-                                    <!-- Portfolio Modal - Image-->
-                                    <img class="img-fluid rounded mb-5" src="assets/img/portfolio/secrets-new-1.png" alt="..." />
-                                    <!-- Portfolio Modal - Text-->
-                                    <p class="mb-4">Secrets app: A web application which uses mainly Node.js, Express and EJS is a minimalist clone of the “Whisper app” where users can post their secrets anonymously and view others secrets as well. Additionally Bootstrap is used for styling and all the data is stored in MongoDB using Mongoose.</p>
-                                    <a href="https://github.com/utkarshsinh/Secrets" target="_blank">
-                                        <button class="btn btn-primary" >
-                                            <i class="fa-solid fa-code"></i>
-                                            Code Link
-                                        </button>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+          </article>
+          <article>
+            <img class="art" src="assets/img/checkout.svg" width="400" height="225" loading="lazy" alt="AWS Lambda connecting storage to notifications">
+            <div class="project-copy">
+              <h3>Serverless checkout</h3>
+              <p>In this Java prototype, uploading a file to Amazon S3 triggers a Lambda function. It sends each checkout event through SNS so a separate billing service can pick it up.</p>
+              <div class="project-links">
+                <a href="https://github.com/utkarshsinh/LambdaApiSNS" class="text-link" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub — Serverless checkout">View on GitHub <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+              </div>
             </div>
-        </div>
-        <!-- Portfolio Modal 5-->
-        <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" aria-labelledby="portfolioModal5" aria-hidden="true">
-            <div class="modal-dialog modal-xl">
-                <div class="modal-content">
-                    <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button></div>
-                    <div class="modal-body text-center pb-5">
-                        <div class="container">
-                            <div class="row justify-content-center">
-                                <div class="col-lg-8">
-                                    <!-- Portfolio Modal - Title-->
-                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Note Keeper</h2>
-                                    <!-- Icon Divider-->
-                                    <div class="divider-custom">
-                                        <div class="divider-custom-line"></div>
-                                        <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                        <div class="divider-custom-line"></div>
-                                    </div>
-                                    <!-- Portfolio Modal - Image-->
-                                    <img class="img-fluid rounded mb-5" src="assets/img/portfolio/keeper-new.png" alt="..." />
-                                    <!-- Portfolio Modal - Text-->
-                                    <p class="mb-4">This is a Google Keep inspired, Notes keeping app - "Keeper" to manage all your notes. It has been developed using React and JSX and styled with CSS and Material UI. This project was developed using CodeSandbox.<br><a href="https://svvblw.csb.app/" target="_blank">https://svvblw.csb.app/</a></p>
-                                    <a href="https://github.com/utkarshsinh/KeeperApp" target="_blank">
-                                        <button class="btn btn-primary" >
-                                            <i class="fa-solid fa-code"></i>
-                                            Code Link
-                                        </button>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+          </article>
+          <article>
+            <div class="art plot">
+              <svg class="cluster-chart" viewBox="0 0 400 225" aria-hidden="true"></svg>
+              <noscript>DBSCAN</noscript>
             </div>
-        </div>
-        <!-- Portfolio Modal 6-->
-        <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" aria-labelledby="portfolioModal6" aria-hidden="true">
-            <div class="modal-dialog modal-xl">
-                <div class="modal-content">
-                    <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button></div>
-                    <div class="modal-body text-center pb-5">
-                        <div class="container">
-                            <div class="row justify-content-center">
-                                <div class="col-lg-8">
-                                    <!-- Portfolio Modal - Title-->
-                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Simple Calculator</h2>
-                                    <!-- Icon Divider-->
-                                    <div class="divider-custom">
-                                        <div class="divider-custom-line"></div>
-                                        <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                        <div class="divider-custom-line"></div>
-                                    </div>
-                                    <!-- Portfolio Modal - Image-->
-                                    <img class="img-fluid rounded mb-5" src="assets/img/portfolio/calculator.png" alt="..." />
-                                    <!-- Portfolio Modal - Text-->
-                                    <p class="mb-4">Created a GUI based simple calculator using the Python Tkinter module, which can perform basic arithmetic operations addition, subtraction, multiplication, and division.
-                                        Here is how our calculator will look, which is made by using the input field, buttons and for the calculation purpose we will use logic in our code defined in functions, like if you want to add two numbers then behind this there is a logic for addition, similarly for substraction, multiplication, etc, we have created functions whose task is to perform these operations.
-                                        We have an Input Field in which the user input will be shown and the final result of the calculation will be displayed.</p>
-                                    <a href="https://github.com/utkarshsinh/Calculator" target="_blank">
-                                        <button class="btn btn-primary" >
-                                            <i class="fa-solid fa-code"></i>
-                                            Code Link
-                                        </button>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="project-copy">
+              <h3>DBSCAN clustering</h3>
+              <p>I implemented a clustering algorithm in Python and compared it with scikit-learn. Then I shuffled the data ten times to see how much the results depended on input order.</p>
+              <div class="project-links">
+                <button class="text-link" type="button" id="try-demo" aria-haspopup="dialog" hidden>Try demo <svg class="icon right" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></button>
+                <a href="https://github.com/utkarshsinh/DBSCAN" class="text-link" target="_blank" rel="noopener noreferrer" aria-label="DBSCAN on GitHub">GitHub <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+              </div>
             </div>
+          </article>
         </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <!-- * *                               SB Forms JS                               * *-->
-        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
-        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-        <script src="https://code.iconify.design/2/2.2.1/iconify.min.js"></script>
-        <script>
-          AOS.init();
-        </script>
-    </body>
+      </div>
+      <dialog id="demo" aria-labelledby="demo-title">
+        <button type="button" class="icon-button dismiss" aria-label="Close demo"><svg class="icon close" aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+        <h3 id="demo-title">DBSCAN clustering</h3>
+        <p>Move the radius slider to see which points form a group. A point needs at least five points within its radius, including itself, to start a cluster. Gray points are outliers.</p>
+        <div class="plot"><svg class="cluster-chart" viewBox="0 0 400 225" aria-label="Clusters of sample points" role="img"></svg></div>
+        <div class="result"><label for="radius">Radius <span id="radius-value"></span></label><output for="radius"></output></div>
+        <input id="radius" type="range" min="4" max="36" step="1" value="14">
+        <div class="result"><span>Simulated data · Runs in your browser</span><button class="text-link" type="button" id="reset-demo">Reset</button></div>
+      </dialog>
+    </section>
+
+    <section id="education" class="block split container" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div class="schools">
+        <article>
+          <div>
+            <h3><a href="https://www.judsonu.edu/program/doctor-of-education-in-computer-science/" target="_blank" rel="noopener noreferrer">Judson University <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a></h3>
+            <p>Doctor of Education in Computer Science</p>
+          </div>
+          <span class="period">Planned start, spring 2027</span>
+        </article>
+        <article>
+          <div>
+            <h3>University of California, Riverside</h3>
+            <p>M.S. in Computer Science</p>
+            <p>GPA 3.92/4.00</p>
+          </div>
+          <span class="period">2023</span>
+        </article>
+        <article>
+          <div>
+            <h3>IIT (ISM) Dhanbad</h3>
+            <p>B.Tech. in Electronics and Instrumentation Engineering</p>
+          </div>
+          <span class="period">2019</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="recognition" class="block split container" aria-labelledby="recognition-title">
+      <h2 id="recognition-title">Recognition<br> &amp; service</h2>
+      <div class="awards">
+        <article>
+          <svg class="icon award" aria-hidden="true"><use href="assets/icons.svg#award"/></svg>
+          <div>
+            <h3><a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/" target="_blank" rel="noopener noreferrer">AWS Certified Solutions Architect – Associate <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a></h3>
+            <p>Amazon Web Services</p>
+          </div>
+        </article>
+        <article>
+          <svg class="icon trophy" aria-hidden="true"><use href="assets/icons.svg#trophy"/></svg>
+          <div>
+            <h3>CGI Apex Awards</h3>
+            <p>For client delivery and collaboration across teams.</p>
+          </div>
+        </article>
+        <article>
+          <svg class="icon book" aria-hidden="true"><use href="assets/icons.svg#book"/></svg>
+          <div>
+            <h3><a href="https://ieeesyscon.org/2027" target="_blank" rel="noopener noreferrer">IEEE SysCon 2027 <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a></h3>
+            <p>Appointed as a technical program committee reviewer for the IEEE International Systems Conference.</p>
+          </div>
+        </article>
+        <article>
+          <svg class="icon code" aria-hidden="true"><use href="assets/icons.svg#code"/></svg>
+          <div>
+            <h3><a href="https://openbyte-np.org/hackathon/" target="_blank" rel="noopener noreferrer">OpenByte Hacks 2027 <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a></h3>
+            <p>Invited to judge projects by middle and high school students at this January hackathon.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <h2 id="contact-title">Get in touch<span>.</span></h2>
+      <div class="email">
+        <a href="mailto:utkarshsinh96@gmail.com">utkarshsinh96@gmail.com <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+        <button class="icon-button copy-email" aria-label="Copy email address" title="Copy email address" type="button" hidden><svg class="icon copy" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg class="icon check" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+        <span role="status" class="copy-result"></span>
+      </div>
+      <div class="footer-links">
+        <span>© <span id="year">2026</span> Utkarsh Sinh</span>
+        <a href="https://github.com/utkarshsinh" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+        <a href="https://www.linkedin.com/in/-utkarsh-sinh/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+        <a href="#top" class="back">Back to top <svg class="icon down" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

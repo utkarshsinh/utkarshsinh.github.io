@@ -1,6 +1,24 @@
-# utkarshsinh.github.io
+# Utkarsh Sinh
 
-https://utkarshsinh.netlify.app/
+[Visit the portfolio](https://utkarshsinh.netlify.app/) · [Download my résumé](https://utkarshsinh.netlify.app/assets/Utkarsh-Sinh-Resume.pdf)
 
-<img width="1280" alt="image" src="https://user-images.githubusercontent.com/107430204/182599290-c92d7bf6-c654-4eb6-bf9a-9e250eb32466.png">
-https://utkarshsinh.github.io/ (Form is inactive)
+![Utkarsh Sinh, Senior Software Engineer at Capital One](assets/img/portfolio.jpg)
+
+My engineering work, selected projects, education, and professional service. The portfolio is a static site built with HTML, CSS, and JavaScript. Netlify publishes the root of `main` with no build step.
+
+## Local preview
+
+Run `python3 -m http.server 8000` from the repository root, then visit [localhost:8000](http://localhost:8000). Serving over HTTP lets the browser load the shared SVG icons.
+
+## Maintenance
+
+- Update the portfolio copy, structured data, and links in `index.html`.
+- Replace `assets/Utkarsh-Sinh-Resume.pdf` when publishing a new résumé.
+- The day and night palettes are in `css/styles.css`. The theme control stores the visitor’s preference in their browser.
+- `js/clusters.js` runs a small DBSCAN demonstration on synthetic points. The original [Python project](https://github.com/utkarshsinh/DBSCAN) is separate.
+
+## Assets
+
+The illustrations are original to this portfolio. App screenshots come from [SpinTyre](https://github.com/utkarshsinh/SpinTyreWeb). Employer marks belong to [Capital One](https://www.capitalone.com/), [DVI Grid Solutions](https://www.dvigridsolutions.com/), and [CGI](https://www.cgi.com/). The GitHub and LinkedIn icons come from [Simple Icons](https://simpleicons.org/).
+
+DM Sans and Newsreader are self-hosted under the SIL Open Font License. See the license files in [assets/fonts](assets/fonts/).

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 225" width="400" height="225">
+  <title>Serverless checkout flow from storage to Lambda to notifications</title>
+  <defs>
+    <pattern id="grid" width="24" height="14" patternUnits="userSpaceOnUse">
+      <path fill="#c57c57" fill-opacity=".4" d="M6 3a.75.75 0 1 0 .01 0m12 7a.75.75 0 1 0 .01 0"/>
+    </pattern>
+    <filter id="shadow" x="-40%" y="-70%" width="180%" height="240%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <linearGradient id="clay">
+      <stop stop-color="#cd4f1b"/>
+      <stop offset=".47" stop-color="#f67634"/>
+      <stop offset=".52" stop-color="#de5319"/>
+      <stop offset="1" stop-color="#b74418"/>
+    </linearGradient>
+    <linearGradient id="porcelain">
+      <stop stop-color="#f3d1b4"/>
+      <stop offset=".46" stop-color="#ffebd4"/>
+      <stop offset=".54" stop-color="#f1ceb1"/>
+      <stop offset="1" stop-color="#e9bca0"/>
+    </linearGradient>
+    <linearGradient id="orange" x2="0" y2="1">
+      <stop stop-color="#ff9244"/>
+      <stop offset="1" stop-color="#ed682a"/>
+    </linearGradient>
+    <path id="plate" d="M-9-39Q0-44 9-39L65-7Q77 0 65 7L9 39Q0 44-9 39L-65 7Q-77 0-65-7Z"/>
+    <path id="edge" d="M-71 0Q-71 4-65 7L-9 39Q0 44 9 39L65 7Q71 4 71 0V13Q71 17 65 20L9 52Q0 57-9 52L-65 20Q-71 17-71 13Z"/>
+    <g id="tile" transform="scale(.68)">
+      <use xlink:href="#plate" y="25" fill="#b35d32" opacity=".32" filter="url(#shadow)"/>
+      <use xlink:href="#plate" y="15" fill="#b5704e" opacity=".32"/>
+      <use xlink:href="#edge" fill="url(#porcelain)"/>
+      <use xlink:href="#plate" fill="#fff9ee" stroke="#fffdf7" stroke-width="1.8"/>
+      <path d="M-58 18l3 1.7m4 2.3 3 1.7m4 2.3 3 1.7" stroke="#bb7859" stroke-linecap="round" stroke-width="2.8"/>
+    </g>
+    <g id="pin" fill="#ffead7" stroke="#c97549" stroke-width="1.1">
+      <ellipse rx="3.3" ry="2"/>
+      <ellipse rx="1.2" ry=".7" fill="#c97549" stroke="none"/>
+    </g>
+    <path id="pulse" fill="#143d34" stroke="#143d34" stroke-linejoin="round" d="M5-3 2 3-5-1Z"/>
+  </defs>
+  <path fill="#ffe9d6" d="M0 0h400v225H0z"/>
+  <path fill="url(#grid)" d="M0 0h400v225H0z"/>
+  <g fill="none" stroke="#d28660" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity=".55">
+      <path d="M-3 65l46 26 40-23 56 32M-3 74l46 26 40-23 55 32M134 86l-38-22 50-33"/>
+      <path d="M403 146l-36-21-36 21-49-28M403 155l-36-21-69 40-52-30M403 165l-36-21-33 19"/>
+      <path d="M297-3l-55 32 27 16-35 20M311-3l-55 32 27 16-54 31M36 229l97-56 33 19 44-25M53 229l80-46 33 19 60-35"/>
+      <path d="M-3 188l65-37M403 43l-63 36M153 47l-21 12-38-22M246 167l54 31 18-10" stroke-dasharray="2 4"/>
+    </g>
+    <path d="M14 152l31-18 18 10M12 180l36-21 15 9 28-16M133 166l36-21M286 89l-30-17 44-25M270 132l22 13 43-25M329 76l41 24 32-18M367 34l-41 24"/>
+    <path d="M67 152l24 14 67-39 25 15 40-23M226 132l25 15 74-43-13-8 23-14" stroke="#dd713d" stroke-width="1.5"/>
+    <path d="M77 147l14 8 61-35 28 16M224 123l27 15 59-34-20-12 38-22" stroke="#32594c" stroke-width="1.5"/>
+  </g>
+  <use xlink:href="#pulse" x="122" y="137"/>
+  <use xlink:href="#pulse" x="286" y="118"/>
+  <g>
+    <use xlink:href="#pin" x="14" y="152"/>
+    <use xlink:href="#pin" x="12" y="180"/>
+    <use xlink:href="#pin" x="146" y="31"/>
+    <use xlink:href="#pin" x="94" y="37"/>
+    <use xlink:href="#pin" x="133" y="166"/>
+    <use xlink:href="#pin" x="91" y="166"/>
+    <use xlink:href="#pin" x="256" y="72"/>
+    <use xlink:href="#pin" x="300" y="47"/>
+    <use xlink:href="#pin" x="334" y="163"/>
+    <use xlink:href="#pin" x="318" y="188"/>
+    <use xlink:href="#pin" x="292" y="145"/>
+    <use xlink:href="#pin" x="367" y="34"/>
+  </g>
+  <g transform="translate(65 130)">
+    <use xlink:href="#tile"/>
+    <g fill="none" stroke="#143d34" stroke-width="2.35" stroke-linejoin="round">
+      <ellipse cy="-9" rx="15" ry="5.5"/>
+      <path d="M-15-9l3.7 18c1.2 6 21.4 6 22.6 0L15-9"/>
+      <path d="M-9-4c2 13 16 13 18 0" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(330 73)">
+    <use xlink:href="#tile"/>
+    <g fill="none" stroke="#143d34" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+      <rect x="-16" y="-11" width="32" height="22" rx="3"/>
+      <path d="M-15-9-2 1q2 1.6 4 0L15-9"/>
+    </g>
+  </g>
+  <g transform="translate(200 92)">
+    <use xlink:href="#plate" y="39" fill="#a8461a" opacity=".30" filter="url(#shadow)"/>
+    <use xlink:href="#plate" y="31" fill="#bf531e" opacity=".17"/>
+    <use xlink:href="#edge" y="15" fill="url(#clay)"/>
+    <use xlink:href="#plate" y="15" fill="#ffb47a" stroke="#ffbb8c"/>
+    <use xlink:href="#edge" fill="url(#clay)"/>
+    <use xlink:href="#plate" fill="url(#orange)" stroke="#ffab74" stroke-width="1.25"/>
+    <path fill="#fffcf3" d="M-21-21H-4L17 13H27V21H10L0 5-11 21H-23L-6-4-12-13H-21Z"/>
+    <path d="M-61 17l2 1.1m3 1.7 2 1.2m3 1.7 2 1.2m3 1.7 2 1.1m3 1.8 2 1.1" stroke="#ffbd86" stroke-width="2" stroke-linecap="round"/>
+    <path d="M45 25l13-7" stroke="#aa4219" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M45 25l6-3.2" stroke="#ffeec7" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>
