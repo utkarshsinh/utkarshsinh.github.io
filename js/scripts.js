@@ -86,3 +86,52 @@ if (navigator.clipboard?.writeText) {
   });
 }
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+const contactForm = document.querySelector("#contactForm");
+const send = contactForm.querySelector("button");
+const notice = contactForm.querySelector('[role="status"]');
+
+// The GitHub Pages mirror needs a regular cross-origin POST to the Netlify site.
+if (location.hostname === "utkarshsinh.github.io") {
+  contactForm.action = document.querySelector('link[rel="canonical"]').href;
+} else {
+  contactForm.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (send.disabled) return;
+    const fields = contactForm.querySelectorAll("input:not([type=hidden]), textarea");
+    const data = new URLSearchParams(new FormData(contactForm));
+    data.set("form-name", contactForm.getAttribute("name"));
+    send.disabled = true;
+    fields.forEach(field => field.readOnly = true);
+    send.querySelector("span").textContent = "Sending…";
+    notice.classList.remove("error");
+    notice.textContent = "";
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: data,
+        signal: controller.signal
+      });
+      if (!response.ok) throw new Error("Submission failed");
+      contactForm.reset();
+      notice.textContent = "Thanks! Your message was sent.";
+    } catch {
+      notice.classList.add("error");
+      notice.textContent = "I couldn’t confirm delivery. Please try again or email me directly.";
+    } finally {
+      clearTimeout(timeout);
+      fields.forEach(field => field.readOnly = false);
+      send.disabled = false;
+      send.querySelector("span").textContent = "Send message";
+    }
+  });
+}
+
+contactForm.addEventListener("input", event => {
+  const field = event.target;
+  if (field.required) field.setCustomValidity(field.value.trim() ? "" : "Please enter a value.");
+  notice.textContent = "";
+});

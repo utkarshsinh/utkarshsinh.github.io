@@ -17,6 +17,10 @@ Run `python3 -m http.server 8000` from the repository root, then visit [localhos
 - The day and night palettes are in `css/styles.css`. The theme control stores the visitor’s preference in their browser.
 - `js/clusters.js` runs a small DBSCAN demonstration on synthetic points. The original [Python project](https://github.com/utkarshsinh/DBSCAN) is separate.
 
+## Contact form
+
+The form retains the Netlify Forms name `portfolio`. Name, email, and message are required. Phone is optional. Netlify handles submissions and checks the hidden `bot-field` honeypot. The GitHub Pages mirror posts to the Netlify site with a standard form submission. The local preview server only serves static files.
+
 ## Assets
 
 The illustrations are original to this portfolio. App screenshots come from [SpinTyre](https://github.com/utkarshsinh/SpinTyreWeb). Employer marks belong to [Capital One](https://www.capitalone.com/), [DVI Grid Solutions](https://www.dvigridsolutions.com/), and [CGI](https://www.cgi.com/). The GitHub and LinkedIn icons come from [Simple Icons](https://simpleicons.org/).

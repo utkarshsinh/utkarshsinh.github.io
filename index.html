@@ -85,7 +85,7 @@
     <aside class="highlights" aria-label="At a glance">
       <ul class="container">
         <li><svg class="icon case" aria-hidden="true"><use href="assets/icons.svg#case"/></svg><div><strong>6 years</strong><span>Engineering experience</span></div></li>
-        <li><svg class="icon layers" aria-hidden="true"><use href="assets/icons.svg#layers"/></svg><div><strong>300K+</strong><span>Documents processed daily</span></div></li>
+        <li><svg class="icon phone" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><a href="https://apps.apple.com/us/app/spintyre/id6748114910" target="_blank" rel="noopener noreferrer"><strong>SpinTyre</strong><span>Published on the App Store <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></span></a></li>
         <li><svg class="icon award" aria-hidden="true"><use href="assets/icons.svg#award"/></svg><div><strong>AWS Certified</strong><span>Solutions Architect – Associate</span></div></li>
         <li><svg class="icon cap" aria-hidden="true"><use href="assets/icons.svg#cap"/></svg><div><strong>M.S. in CS</strong><span>UC Riverside</span></div></li>
       </ul>
@@ -101,26 +101,38 @@
           <summary>
             <span class="company"><img src="assets/img/capital-one.png" alt="" width="50" height="50" loading="lazy"></span>
             <span class="job-title"><strong>Capital One</strong>Senior Software Engineer</span>
-            <span class="period">Sep 2024 – Present</span>
+            <span class="period">Oct 2026 – Present</span>
             <span class="plus" aria-hidden="true"></span>
           </summary>
           <div class="job-info">
-            <p>I led the development of Spring Boot services that process over 300,000 documents a day. I designed the Kafka consumers to distribute that work and made retries safe so a failed event wouldn’t create duplicate records.</p>
-            <p>I built pipelines that load data into Snowflake and helped bring unit test coverage above 90%. I also mentor engineers through design reviews.</p>
-            <ul class="tools" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>AWS</li><li>Snowflake</li></ul>
+            <p>I returned to Capital One in Richmond, Virginia, as a senior engineer. My focus is backend engineering, particularly API design, database performance, and reliability in production.</p>
+            <ul class="tools" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>AWS</li></ul>
           </div>
         </details>
         <details>
           <summary>
             <span class="company"><img src="assets/img/dvi.png" alt="" width="50" height="50" loading="lazy"></span>
-            <span class="job-title"><strong>DVI Grid Solutions</strong>Senior Software Engineer</span>
-            <span class="period">2026</span>
+            <span class="job-title"><strong>Dominion Energy</strong>Software Engineer · DVI Grid Solutions</span>
+            <span class="period">Jun 2026 – Oct 2026</span>
             <span class="plus" aria-hidden="true"></span>
           </summary>
           <div class="job-info">
-            <p>At DVI, a Dominion Energy company, I built services for electric utilities that share a grid planning platform. Each request carried the utility’s identity so the services could keep customer data separate.</p>
-            <p>I automated grid data imports with Kafka and split meter reading logic into smaller components that engineers could test independently.</p>
-            <ul class="tools" aria-label="Technologies"><li>Java 17</li><li>Kafka</li><li>REST APIs</li><li>Kubernetes</li></ul>
+            <p>I built services for electric grid optimization. When a connection restarted, the software needed to retain the last meter readings and their timestamps. I updated the DNP3 service to preserve both and added time limits to retries for pending writes.</p>
+            <p>I also worked on Kafka integrations, deployed services on Kubernetes, and investigated production issues across services.</p>
+            <ul class="tools" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>Kubernetes</li></ul>
+          </div>
+        </details>
+        <details>
+          <summary>
+            <span class="company"><img src="assets/img/capital-one.png" alt="" width="50" height="50" loading="lazy"></span>
+            <span class="job-title"><strong>Capital One</strong>Software Engineer</span>
+            <span class="period">Sep 2024 – Jun 2026</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="job-info">
+            <p>I built services that generated customer letters across multiple business lines. For notifications, I used Kafka, retry delays, and locking to keep concurrent workers from processing the same event twice.</p>
+            <p>I built data pipelines with DocumentDB, Redis, and Snowflake, then created QuickSight and Observe dashboards so teams could spot processing delays. I also updated Jenkins pipelines and container deployments on AWS Fargate.</p>
+            <ul class="tools" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>AWS Fargate</li><li>Snowflake</li></ul>
           </div>
         </details>
         <details>
@@ -131,9 +143,9 @@
             <span class="plus" aria-hidden="true"></span>
           </summary>
           <div class="job-info">
-            <p>I built access controls for enterprise applications and set API versioning standards so teams could release changes without breaking existing integrations.</p>
-            <p>I improved database performance by 40% by tuning SQL queries, indexes, and table structures. CGI recognized my work with Apex Awards for client delivery and collaboration.</p>
-            <ul class="tools" aria-label="Technologies"><li>Spring Boot</li><li>OAuth 2.0</li><li>JWT</li><li>SQL</li></ul>
+            <p>I built Java services for financial and insurance platforms in Hyderabad, India. I secured REST APIs for internal teams and external partners using Spring Security, OAuth 2.0, and JWT.</p>
+            <p>I tuned SQL indexes and Hibernate queries for applications with heavy read traffic and added unit and end-to-end tests. CGI recognized my work on client projects with an Apex Award.</p>
+            <ul class="tools" aria-label="Technologies"><li>Spring Boot</li><li>Hibernate</li><li>SQL</li><li>JUnit</li><li>Selenium</li></ul>
           </div>
         </details>
       </div>
@@ -238,8 +250,8 @@
         <article>
           <svg class="icon trophy" aria-hidden="true"><use href="assets/icons.svg#trophy"/></svg>
           <div>
-            <h3>CGI Apex Awards</h3>
-            <p>For client delivery and collaboration across teams.</p>
+            <h3>CGI Apex Award</h3>
+            <p>For engineering contributions to client projects.</p>
           </div>
         </article>
         <article>
@@ -262,11 +274,28 @@
 
   <footer id="contact" aria-labelledby="contact-title">
     <div class="container">
-      <h2 id="contact-title">Get in touch<span>.</span></h2>
-      <div class="email">
-        <a href="mailto:utkarshsinh96@gmail.com">utkarshsinh96@gmail.com <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
-        <button class="icon-button copy-email" aria-label="Copy email address" title="Copy email address" type="button" hidden><svg class="icon copy" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg class="icon check" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
-        <span role="status" class="copy-result"></span>
+      <div class="contact-grid">
+        <div>
+          <h2 id="contact-title">Get in touch<span>.</span></h2>
+          <p class="contact-lead">Have a project in mind or a question about my work? Send a message here or email me directly.</p>
+          <div class="email">
+            <a href="mailto:utkarshsinh96@gmail.com">utkarshsinh96@gmail.com <svg class="icon northeast" aria-hidden="true"><use href="assets/icons.svg#northeast"/></svg></a>
+            <button class="icon-button copy-email" aria-label="Copy email address" title="Copy email address" type="button" hidden><svg class="icon copy" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg class="icon check" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+            <span role="status" class="copy-result"></span>
+          </div>
+        </div>
+        <form id="contactForm" name="portfolio" method="POST" data-netlify="true" netlify-honeypot="bot-field" aria-label="Contact Utkarsh">
+          <input type="hidden" name="form-name" value="portfolio">
+          <label hidden>Leave this empty<input name="bot-field" autocomplete="off" tabindex="-1"></label>
+          <label>Name<input name="name" type="text" autocomplete="name" required maxlength="100"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+          <label class="full">Phone <span>(optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+          <label class="full">Message<textarea name="message" rows="4" maxlength="5000" required></textarea></label>
+          <div class="full form-actions">
+            <button class="button" type="submit"><span>Send message</span> <svg class="icon right" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></button>
+            <p role="status" aria-live="polite"></p>
+          </div>
+        </form>
       </div>
       <div class="footer-links">
         <span>© <span id="year">2026</span> Utkarsh Sinh</span>
